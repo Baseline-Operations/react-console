@@ -154,7 +154,7 @@
   "dependencies": {
     "ansi-escapes": "^7.2.0",
     "cli-cursor": "^5.0.0",
-    "react-reconciler": "^0.33.0"
+    "react-reconciler": "^0.34.0"
   },
   "optionalDependencies": {
     "@mastra/node-speaker": "^0.1.0"
